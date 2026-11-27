@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-cream: #FAF6F0;
+  --color-cream-dark: #F3ECE2;
+  --color-beige: #E8DDD0;
+  --color-pastel-pink: #F6D8DC;
+  --color-soft-rose: #FCECEF;
+  --color-dusty-rose: #B97A82;
+  --color-dusty-rose-dark: #9B5C65;
+  --color-gold-accent: #C5A059;
+  --color-gold-soft: #DFC793;
+  --color-ink: #3B2B2D;
+  --color-ink-muted: #705A5D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.stitch-border {
+  background-image: linear-gradient(to right, rgba(197, 160, 89, 0.45) 55%, transparent 55%);
+  background-position: bottom;
+  background-size: 12px 1.5px;
+  background-repeat: repeat-x;
+}
+
+.linen-pattern {
+  background-color: #FAF6F0;
+  background-image:
+    radial-gradient(rgba(185, 122, 130, 0.06) 1px, transparent 1px),
+    radial-gradient(rgba(197, 160, 89, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}

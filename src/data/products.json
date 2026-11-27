@@ -1,0 +1,172 @@
+[
+  {
+    "id": "mantel-cartuchos-rosados",
+    "name": "Mantel Bordado con Canastas de Cartuchos Rosados",
+    "pieceType": "Manteles",
+    "category": "Diseños florales",
+    "price": "Desde $60.00",
+    "featured": true,
+    "recent": true,
+    "isRealWork": true,
+    "image": "/images/mantel-cartuchos-rosados.jpg",
+    "description": "Espectacular mantel blanco bordado con hilo en canastas de cartuchos rosados, coronas florales con aves al centro y orilla festoneada. El precio es desde $60.00 según el tamaño de la mesa.",
+    "customizationOptions": {
+      "threads": ["Rosa pastel y verde hoja", "Rojo y dorado", "Azul floral", "Colores a elección"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Desde $60.00 según medidas (4, 6, 8 o más puestos)"
+    }
+  },
+  {
+    "id": "gabachas-reales-flores",
+    "name": "Gabachas Blancas Bordadas con Flores y Bolsillo",
+    "pieceType": "Gabachas",
+    "category": "Bordados personalizados",
+    "price": 6,
+    "featured": true,
+    "recent": true,
+    "isRealWork": true,
+    "image": "/images/gabachas-reales-flores.jpg",
+    "description": "Gabachas artesanales con orilla festoneada, amplio bolsillo delantero y finos bordados de rosas, margaritas o cerezos en el color de hilo que prefieras.",
+    "customizationOptions": {
+      "threads": ["Amarillo y verde", "Rojo clásico", "Rosa pastel", "Combinación personalizada"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Puedes personalizar flores y agregar tu nombre"
+    }
+  },
+  {
+    "id": "sobrefunda-danielito-osito",
+    "name": "Sobrefunda con Nombre Personalizado y Osito Bordado",
+    "pieceType": "Sobrefundas",
+    "category": "Nombres personalizados",
+    "price": 6,
+    "featured": true,
+    "recent": true,
+    "isRealWork": true,
+    "image": "/images/sobrefunda-danielito-osito.jpg",
+    "description": "Sobrefunda blanca con vuelito y encaje bordado en azul, osito tierno con gorrita, flores laterales y nombre personalizado con hilo.",
+    "customizationOptions": {
+      "threads": ["Azul cielo", "Rosa pastel", "Verde suave", "Dorado y blanco"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Ideal para bebés, niños o regalo con nombre propio"
+    }
+  },
+  {
+    "id": "mantilla-bebe-alexander-flor",
+    "name": "Mantilla para Bebé Bordada con Flor en Relieve y Nombre",
+    "pieceType": "Mantillas",
+    "category": "Regalos artesanales",
+    "price": 8,
+    "featured": true,
+    "recent": true,
+    "isRealWork": true,
+    "image": "/images/mantilla-bebe-alexander-flor.jpg",
+    "description": "Mantilla para bebé con orilla festoneada, dibujo infantil con corazón, flor decorativa en relieve y nombre personalizado en hilo.",
+    "customizationOptions": {
+      "threads": ["Azul bebé", "Rosa pastel", "Blanco y plata", "Rojo carmesí"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Perfecta para nacimientos, presentaciones o bautizos"
+    }
+  },
+  {
+    "id": "manta-jarras-flecos",
+    "name": "Manta Bordada con Jarras Florales y Flecos de Colores",
+    "pieceType": "Mantas",
+    "category": "Dibujos con hilos",
+    "price": 12,
+    "featured": true,
+    "recent": false,
+    "isRealWork": true,
+    "image": "/images/manta-jarras-flecos.jpg",
+    "description": "Manta artesanal decorada con coloridas jarras y vasos bordados con hilo, flores alrededor y flecos multicolor en toda la orilla.",
+    "customizationOptions": {
+      "threads": ["Multicolor alegre", "Rosa viejo y crema", "Azul y verde", "Tonos a elección"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Elaborada con detalles llenos de color"
+    }
+  },
+  {
+    "id": "sobrefunda-no-se-vivir-sin-ti",
+    "name": "Sobrefunda con Flores, Aves y Encaje Azul",
+    "pieceType": "Sobrefundas",
+    "category": "Diseños florales",
+    "price": 6,
+    "featured": false,
+    "recent": false,
+    "isRealWork": true,
+    "image": "/images/funda-flores-aves-azul.jpg",
+    "description": "Delicada sobrefunda blanca con borde de encaje azul, bordada a detalle con flores en tonos azules y verdes, dos avecitas y dedicatoria personalizada.",
+    "customizationOptions": {
+      "threads": ["Azul cielo y verde", "Rosa pastel y dorado", "Rojo clásico", "Personalizado"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Disponible con frase o nombre personalizado"
+    }
+  },
+  {
+    "id": "sobrefunda-quererte-aves",
+    "name": "Sobrefunda Bordada con Aves 'Qué Bonito es Quererte'",
+    "pieceType": "Sobrefundas",
+    "category": "Corazones bordados",
+    "price": 6,
+    "featured": false,
+    "recent": false,
+    "isRealWork": true,
+    "image": "/images/bordado-quererte-aves.jpg",
+    "description": "Sobrefunda con hilo rosa pastel sobre tela blanca, dos palomas bordadas en relieve y frase romántica o nombre personalizado en letra curva.",
+    "customizationOptions": {
+      "threads": ["Rosa pastel", "Rosa viejo", "Azul cielo", "Dorado suave"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Puedes cambiar la frase o agregar nombres"
+    }
+  },
+  {
+    "id": "mantillas-bebe-bordadas",
+    "name": "Mantillas para Bebé en Rojo Carmesí y Blanco Plata",
+    "pieceType": "Mantillas",
+    "category": "Regalos artesanales",
+    "price": 8,
+    "featured": false,
+    "recent": false,
+    "isRealWork": true,
+    "image": "/images/mantillas-bebe-bordadas.jpg",
+    "description": "Mantillas para bebé con orilla festoneada, flores bordadas en relieve y detalle 'BeBe' o el nombre que prefieras.",
+    "customizationOptions": {
+      "threads": ["Rojo carmesí", "Blanco y plata", "Rosa pastel", "Azul bebé"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Ideal para regalo de bienvenida"
+    }
+  },
+  {
+    "id": "manta-perrito-soy-feliz",
+    "name": "Manta Bordada con Perrito 'Soy Feliz' y Flores",
+    "pieceType": "Mantas",
+    "category": "Dibujos con hilos",
+    "price": 12,
+    "featured": false,
+    "recent": false,
+    "isRealWork": true,
+    "image": "/images/dibujo-perrito-soy-feliz.jpg",
+    "description": "Manta blanca con tierno perrito bordado en hilo verde agua, pelotita, flores laterales en tonos rosa y naranja, y frase personalizada.",
+    "customizationOptions": {
+      "threads": ["Verde agua y rosa", "Azul cielo", "Amarillo y coral", "Colores a elección"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "También se puede adaptar con el nombre del niño o niña"
+    }
+  },
+  {
+    "id": "juego-especial-personalizado",
+    "name": "Juego Especial Mantel, Sobrefundas y Detalles",
+    "pieceType": "Diseños especiales",
+    "category": "Diseños especiales",
+    "price": null,
+    "featured": false,
+    "recent": false,
+    "isRealWork": false,
+    "image": "/images/hero-taller-bordado.jpg",
+    "description": "Conjunto coordinado bajo pedido combinando mantel (desde $60), sobrefundas ($6 c/u), mantas ($12 c/u) o corazones y nombres bordados para bodas o regalos especiales.",
+    "customizationOptions": {
+      "threads": ["Rosa viejo y dorado", "Blanco y crema", "Paleta personalizada"],
+      "supportsNameOrPhrase": true,
+      "estimatedTime": "Cotización personalizada según las piezas elegidas"
+    }
+  }
+]

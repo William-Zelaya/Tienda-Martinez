@@ -1,0 +1,24 @@
+{
+  "name": "dibujando-con-hilos",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tienda en línea artesanal de Alba Elizabeth Martínez - Dibujando con Hilos y Dibujando con el Corazón",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.7"
+  }
+}

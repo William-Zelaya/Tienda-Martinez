@@ -1,0 +1,92 @@
+[
+  {
+    "id": "gal-mantel-cartuchos",
+    "title": "Mantel con Canastas de Cartuchos Rosados",
+    "category": "Diseños florales",
+    "pieceType": "Mantel · Desde $60.00",
+    "isRealWork": true,
+    "image": "/images/mantel-cartuchos-rosados.jpg",
+    "caption": "Mantel completo bordado con cartuchos rosados, coronas de flores y orilla festoneada."
+  },
+  {
+    "id": "gal-gabachas-flores",
+    "title": "Gabachas Bordadas con Flores",
+    "category": "Bordados personalizados",
+    "pieceType": "Gabachas · $6.00",
+    "isRealWork": true,
+    "image": "/images/gabachas-reales-flores.jpg",
+    "caption": "Tres estilos de gabachas blancas con flores amarillas, rosa roja y flores rosadas."
+  },
+  {
+    "id": "gal-sobrefunda-danielito",
+    "title": "Sobrefunda Personalizada 'Danielito'",
+    "category": "Nombres personalizados",
+    "pieceType": "Sobrefunda · $6.00",
+    "isRealWork": true,
+    "image": "/images/sobrefunda-danielito-osito.jpg",
+    "caption": "Sobrefunda con encaje azul, osito con gorra, flores y nombre bordado."
+  },
+  {
+    "id": "gal-mantilla-alexander",
+    "title": "Mantilla de Bebé 'Alexander' con Flor",
+    "category": "Regalos artesanales",
+    "pieceType": "Mantilla · $8.00",
+    "isRealWork": true,
+    "image": "/images/mantilla-bebe-alexander-flor.jpg",
+    "caption": "Mantilla festoneada en azul con flor en relieve, dibujo de bebé y nombre."
+  },
+  {
+    "id": "gal-manta-jarras",
+    "title": "Manta de Jarras y Flecos Multicolor",
+    "category": "Dibujos con hilos",
+    "pieceType": "Manta · $12.00",
+    "isRealWork": true,
+    "image": "/images/manta-jarras-flecos.jpg",
+    "caption": "Manta bordada con jarras florales, vasos de colores y flecos artesanales."
+  },
+  {
+    "id": "gal-perrito-soy-feliz",
+    "title": "Bordado 'Soy Feliz' con Perrito",
+    "category": "Dibujos con hilos",
+    "pieceType": "Manta / Bordado",
+    "isRealWork": true,
+    "image": "/images/dibujo-perrito-soy-feliz.jpg",
+    "caption": "Dibujo en hilo de perrito jugando con pelota y flores laterales."
+  },
+  {
+    "id": "gal-1",
+    "title": "Sobrefunda 'Qué Bonito es Quererte'",
+    "category": "Corazones bordados",
+    "pieceType": "Sobrefunda · $6.00",
+    "isRealWork": true,
+    "image": "/images/bordado-quererte-aves.jpg",
+    "caption": "Puntadas en hilo rosa pastel con aves en vuelo y dedicatoria bordada."
+  },
+  {
+    "id": "gal-2",
+    "title": "Sobrefunda con Encaje Azul y Aves",
+    "category": "Diseños florales",
+    "pieceType": "Sobrefunda · $6.00",
+    "isRealWork": true,
+    "image": "/images/funda-flores-aves-azul.jpg",
+    "caption": "Sobrefunda decorada con flores en tonos azules, verdes y orilla de encaje."
+  },
+  {
+    "id": "gal-3",
+    "title": "Mantillas Bordadas para Bebé",
+    "category": "Regalos artesanales",
+    "pieceType": "Mantillas · $8.00",
+    "isRealWork": true,
+    "image": "/images/mantillas-bebe-bordadas.jpg",
+    "caption": "Mantillas en rojo carmesí y blanco plata con flores en relieve y detalle 'BeBe'."
+  },
+  {
+    "id": "gal-4",
+    "title": "Detalle del Bordado Infantil 'Alexander'",
+    "category": "Nombres personalizados",
+    "pieceType": "Detalle de puntada",
+    "isRealWork": true,
+    "image": "/images/dibujo-bebe-alexander.jpg",
+    "caption": "Acercamiento al relleno de hilo azul con corazón y nombre personalizado."
+  }
+]
