@@ -11,12 +11,13 @@ import {
 export function QrModal({ isOpen, onClose }) {
   const [mode, setMode] = useState('store'); // 'store' | 'whatsapp'
   const [storeUrl, setStoreUrl] = useState(() =>
-    typeof window !== 'undefined' ? window.location.origin : ''
+    STORE_CONFIG.siteUrl ||
+    (typeof window !== 'undefined' ? window.location.origin : '')
   );
   const canvasRef = useRef(null);
 
   const whatsappUrl = buildWhatsAppUrl(getGeneralInquiryMessage());
-  const targetValue = mode === 'store' ? storeUrl.trim() || 'https://wa.me/50360114395' : whatsappUrl;
+  const targetValue = mode === 'store' ? storeUrl.trim() || STORE_CONFIG.siteUrl : whatsappUrl;
 
   useEffect(() => {
     if (!isOpen || !canvasRef.current || !targetValue) return;

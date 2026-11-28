@@ -12,6 +12,7 @@ export const STORE_CONFIG = {
     'Cada creación nace de la pasión por el arte de transformar hilos en detalles especiales. En cada puntada ponemos dedicación, creatividad y mucho corazón.',
   location: 'Santa Ana, El Salvador',
   shippingInfo: 'Pedidos nacionales en El Salvador e internacionales a USA',
+  siteUrl: 'https://tienda-martinez.vercel.app',
   currencySymbol: '$',
   currencyCode: 'USD',
   specialties: [

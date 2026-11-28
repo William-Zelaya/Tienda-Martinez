@@ -107,6 +107,21 @@ export function Footer({ onOpenQr }) {
                 <span>Código QR de la tienda</span>
               </button>
             </div>
+            <a
+              href={STORE_CONFIG.siteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex items-center gap-3 rounded-2xl border border-[#E8DDD0] bg-white p-3 transition-colors hover:border-[#B97A82]"
+            >
+              <img
+                src="/qr/qr-tienda.png"
+                alt="Código QR para abrir la tienda en línea"
+                className="h-16 w-16 rounded-md"
+              />
+              <span className="text-xs font-semibold leading-relaxed text-[#5A4447]">
+                Escanea y abre la tienda en línea
+              </span>
+            </a>
           </div>
         </div>
 
