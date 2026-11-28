@@ -23,7 +23,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen bg-[#FAF6F0] text-[#3B2B2D]">
+    <div className="min-h-screen bg-[#FFFDF9] text-[#243447]">
       <Navbar onOpenQr={() => setQrOpen(true)} />
 
       <main>

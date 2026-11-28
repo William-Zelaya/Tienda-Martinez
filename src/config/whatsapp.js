@@ -11,7 +11,7 @@ export const WHATSAPP_CONFIG = {
   // Número de WhatsApp de Alba Elizabeth Martínez
   localNumber: '60114395',
   ownerName: 'Alba Elizabeth Martínez',
-  brandName: 'Dibujando con Hilos y Dibujando con el Corazón',
+  brandName: 'Dibujando con Hilos | Bordando con el Corazón',
 };
 
 /**

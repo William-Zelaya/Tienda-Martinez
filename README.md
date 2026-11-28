@@ -1,4 +1,4 @@
-# Dibujando con Hilos y Dibujando con el Corazón
+# Dibujando con Hilos | Bordando con el Corazón
 
 Tienda en línea artesanal de **Alba Elizabeth Martínez**, dedicada a la confección y bordado con hilo de manteles, mantas, gabachas, fundas, mantillas y diseños personalizados.
 
@@ -40,7 +40,7 @@ export const WHATSAPP_CONFIG = {
   countryCode: '503', // <-- Coloca aquí el código de país de Alba
   localNumber: '60114395',
   ownerName: 'Alba Elizabeth Martínez',
-  brandName: 'Dibujando con Hilos y Dibujando con el Corazón',
+  brandName: 'Dibujando con Hilos | Bordando con el Corazón',
 };
 ```
 

@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Tienda en línea artesanal de Alba Elizabeth Martínez - Dibujando con Hilos y Dibujando con el Corazón",
+  "description": "Tienda en línea artesanal de Alba Elizabeth Martínez - Dibujando con Hilos | Bordando con el Corazón",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

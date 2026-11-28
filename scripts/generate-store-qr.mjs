@@ -9,7 +9,7 @@ const siteUrl = 'https://tienda-martinez.vercel.app';
 const options = {
   margin: 2,
   errorCorrectionLevel: 'M',
-  color: { dark: '#3B2B2D', light: '#FFFFFF' },
+  color: { dark: '#243447', light: '#FFFFFF' },
 };
 
 await mkdir('public/qr', { recursive: true });

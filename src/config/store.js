@@ -3,7 +3,7 @@
  * Cuando Alba defina sus precios en products.json, ajusta aquí la moneda.
  */
 export const STORE_CONFIG = {
-  brandName: 'Dibujando con Hilos y Dibujando con el Corazón',
+  brandName: 'Dibujando con Hilos | Bordando con el Corazón',
   shortBrandName: 'Dibujando con Hilos',
   ownerName: 'Alba Elizabeth Martínez',
   heroQuote:

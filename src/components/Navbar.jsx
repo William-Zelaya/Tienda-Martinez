@@ -17,7 +17,7 @@ export function Navbar({ onOpenQr }) {
   const handleLinkClick = () => setMobileOpen(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E8DDD0]/80 bg-[#FAF6F0]/95 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[#E8DCC6]/80 bg-[#FFFDF9]/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <a href="#inicio" className="focus:outline-none">
           <BrandLogo />
@@ -28,7 +28,7 @@ export function Navbar({ onOpenQr }) {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-[#5A4447] transition-colors hover:text-[#9B5C65]"
+              className="text-sm font-medium text-[#41556A] transition-colors hover:text-[#B83952]"
             >
               {item.label}
             </a>
@@ -41,7 +41,7 @@ export function Navbar({ onOpenQr }) {
             onClick={onOpenQr}
             title="Código QR de la tienda"
             aria-label="Abrir código QR de la tienda"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E8DDD0] bg-white text-[#5A4447] shadow-2xs transition-colors hover:border-[#B97A82] hover:bg-[#FCECEF] hover:text-[#9B5C65]"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E8DCC6] bg-white text-[#41556A] shadow-2xs transition-colors hover:border-[#D94E67] hover:bg-[#FDE9ED] hover:text-[#B83952]"
           >
             <QrCode className="h-4 w-4" />
           </button>
@@ -50,7 +50,7 @@ export function Navbar({ onOpenQr }) {
             href={buildWhatsAppUrl(getGeneralInquiryMessage())}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2 rounded-full bg-[#B97A82] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#9B5C65] hover:shadow"
+            className="hidden sm:inline-flex items-center gap-2 rounded-full bg-[#D94E67] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#B83952] hover:shadow"
           >
             <MessageCircle className="h-4 w-4" />
             <span>WhatsApp</span>
@@ -59,7 +59,7 @@ export function Navbar({ onOpenQr }) {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E8DDD0] bg-white text-[#3B2B2D] lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#E8DCC6] bg-white text-[#243447] lg:hidden"
             aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
             aria-expanded={mobileOpen}
           >
@@ -69,14 +69,14 @@ export function Navbar({ onOpenQr }) {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-[#E8DDD0] bg-[#FAF6F0] px-4 pb-5 pt-3 lg:hidden">
+        <div className="border-t border-[#E8DCC6] bg-[#FFFDF9] px-4 pb-5 pt-3 lg:hidden">
           <nav className="flex flex-col gap-2" aria-label="Menú móvil">
             {NAV_LINKS.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
                 onClick={handleLinkClick}
-                className="rounded-xl px-3 py-2.5 text-sm font-medium text-[#3B2B2D] transition-colors hover:bg-[#FCECEF] hover:text-[#9B5C65]"
+                className="rounded-xl px-3 py-2.5 text-sm font-medium text-[#243447] transition-colors hover:bg-[#FDE9ED] hover:text-[#B83952]"
               >
                 {item.label}
               </a>
@@ -86,7 +86,7 @@ export function Navbar({ onOpenQr }) {
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleLinkClick}
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#B97A82] px-4 py-2.5 text-sm font-semibold text-white shadow-sm"
+              className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#D94E67] px-4 py-2.5 text-sm font-semibold text-white shadow-sm"
             >
               <MessageCircle className="h-4 w-4" />
               <span>Escribir a Alba por WhatsApp</span>
